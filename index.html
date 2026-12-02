@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>byjerom | Underwater, drone and travel videos for brands</title>
+<meta name="description" content="I'm Jerom. I film underwater, drone and travel videos for dive centers, resorts and travel brands, while travelling through Indonesia.">
+<meta property="og:title" content="byjerom">
+<meta property="og:description" content="Underwater, drone and travel videos for brands.">
+<meta property="og:url" content="https://byjerom.com/">
+<meta property="og:image" content="https://byjerom.com/img/byjerom-profielfoto-zwart.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/icon-512.png">
+<link rel="apple-touch-icon" href="img/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* byjerom: one narrow column (36rem), sections stacked, black contact band. Brand colours: off-white + ink. */
+:root{
+  --paper:#F3F1EC; --ink:#141414; --muted:#6A6862; --line:#D8D4CA;
+  --frame:#232423; --frame-2:#3A3B39;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:36rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{position:relative;padding-block:3.5rem;border-top:1px solid var(--line)}
+section.first{border-top:0;padding-top:2.5rem}
+h2{font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:0 0 1.25rem}
+p{margin:0}
+.stack{display:flex;flex-direction:column;gap:1rem}
+.fill{background:linear-gradient(transparent 62%,rgba(20,20,20,.08) 62%);color:var(--muted);font-weight:600;white-space:nowrap}
+
+
+/* hero */
+.logo{display:block;width:min(100%,19rem);color:var(--ink);margin-bottom:1.75rem}
+.hero{display:grid;grid-template-columns:1fr 11.5rem;gap:2rem;align-items:end}
+.hero>div{min-width:0}
+.sub{font-size:1.6rem;line-height:1.2;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+.where{margin-top:1rem;color:var(--muted);font-size:.95rem;display:flex;align-items:center;gap:.5rem}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ink);flex:none}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:2.75rem;padding:0 1.25rem;border:1.5px solid var(--ink);border-radius:2px;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+/* video placeholders */
+.vid{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:3px;overflow:hidden;color:#EDEBE6;
+  background:radial-gradient(120% 70% at 30% 0%,var(--frame-2),var(--frame) 70%)}
+.vid::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px)}
+.play{position:absolute;left:50%;top:50%;width:2.6rem;height:2.6rem;transform:translate(-50%,-50%);border:1.5px solid rgba(255,255,255,.7);border-radius:50%}
+.play::before{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:.42rem 0 .42rem .7rem;border-color:transparent transparent transparent rgba(255,255,255,.85)}
+.meta{position:absolute;left:.6rem;right:.6rem;bottom:.55rem;display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.04em;opacity:.75;z-index:1}
+.ph{position:absolute;left:.6rem;top:.55rem;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;opacity:.55;z-index:1}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.work figure{margin:0;min-width:0}
+.work figcaption{font-size:.82rem;font-weight:600;margin-top:.5rem;line-height:1.35}
+.work figcaption span{display:block;color:var(--muted);font-weight:500}
+
+/* lists */
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.list li{padding:.85rem 0;border-bottom:1px solid var(--line)}
+.rows{display:grid;grid-template-columns:10rem 1fr;column-gap:1rem;border-top:1px solid var(--ink)}
+.rows>*{padding:.9rem 0;border-bottom:1px solid var(--line);min-width:0}
+.rows dt{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding-top:1.05rem}
+.rows dd{margin:0}
+.offer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
+.offer div{background:var(--paper);padding:1.1rem 1rem 1.25rem}
+.offer h3{font-size:1rem;margin:0 0 .4rem;letter-spacing:-.01em}
+.offer p{font-size:.88rem;color:var(--muted);line-height:1.5}
+.note{margin-top:1.25rem}
+
+/* contact band */
+.contact{background:var(--ink);color:var(--paper);border:0}
+.contact .wrap{padding-block:4rem}
+.contact h2{color:var(--paper)}
+.mail{font-size:clamp(1.3rem,5.5vw,1.9rem);font-weight:800;letter-spacing:-.02em;word-break:break-word;margin:.25rem 0 1rem}
+.contact .muted{color:#A9A69E}
+.contact .btn{border-color:var(--paper);background:var(--paper);color:var(--ink);margin-top:1.5rem}
+footer{background:var(--ink);color:#8C8981;font-size:.8rem;border-top:1px solid #2C2C2B}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:1.25rem}
+footer svg{width:1.6rem;height:1.6rem;color:var(--paper)}
+
+@media (max-width:560px){
+  .hero{grid-template-columns:1fr}
+  .hero .vid{width:min(100%,15rem)}
+  .offer{grid-template-columns:1fr}
+  .rows{grid-template-columns:1fr}
+  .rows dt{border-bottom:0;padding-bottom:0}
+  .sub{font-size:1.4rem}
+}
+@media (prefers-reduced-motion:no-preference){.btn{transition:background .15s,color .15s}.btn:hover{background:var(--ink);color:var(--paper)}.btn.solid:hover{background:transparent;color:var(--ink)}.contact .btn:hover{background:transparent;color:var(--paper)}}
+</style>
+</head>
+<body>
+
+<main id="site">
+<section class="first"><div class="wrap">
+  <svg class="logo" viewBox="140 36 692 88" role="img" aria-label="BY JEROM"><path d="M155.375 116.0V44.0H183.925Q191.225 44.0 195.89999999999998 46.925Q200.575 49.849999999999994 202.85 54.39999999999999Q205.125 58.949999999999996 205.125 63.8Q205.125 69.75 202.3 73.9Q199.475 78.05 194.625 79.5V77.0Q201.425 78.55 204.95 83.44999999999999Q208.475 88.35 208.475 94.6Q208.475 101.0 206.02499999999998 105.8Q203.575 110.6 198.75 113.3Q193.925 116.0 186.825 116.0ZM167.575 104.65H185.325Q188.475 104.65 190.975 103.375Q193.475 102.1 194.89999999999998 99.775Q196.325 97.45 196.325 94.25Q196.325 91.35 195.075 89.05Q193.825 86.75 191.425 85.375Q189.025 84.0 185.675 84.0H167.575ZM167.575 72.75H183.775Q186.375 72.75 188.425 71.75Q190.475 70.75 191.675 68.8Q192.875 66.85 192.875 64.0Q192.875 60.25 190.475 57.75Q188.075 55.25 183.775 55.25H167.575ZM263.975 116.0V86.5L239.475 44.0H253.525L270.075 72.69999999999999L286.575 44.0H300.625L276.175 86.5V116.0ZM398.025 117.5Q389.775 117.5 384.29999999999995 113.2Q378.825 108.9 376.625 101.6L388.525 98.75Q389.075 101.8 391.725 104.0Q394.375 106.2 397.575 106.2Q399.675 106.2 402.025 105.075Q404.375 103.95 405.525 101.45Q406.225 99.85 406.35 97.625Q406.475 95.4 406.475 92.45V44.0H418.675V92.45Q418.675 95.8 418.65 98.32499999999999Q418.625 100.85 418.15 103.07499999999999Q417.675 105.3 416.275 107.65Q413.325 112.75 408.575 115.125Q403.825 117.5 398.025 117.5ZM461.675 116.0V44.0H508.175V55.3H473.725V73.05H502.175V84.35H473.725V104.7H508.175V116.0ZM548.175 116.0V44.0H577.925Q578.9749999999999 44.0 580.625 44.074999999999996Q582.275 44.14999999999999 583.675 44.39999999999999Q589.925 45.349999999999994 594.0 48.55Q598.0749999999999 51.75 600.05 56.625Q602.025 61.5 602.025 67.44999999999999Q602.025 76.25 597.575 82.575Q593.125 88.9 583.925 90.4L578.775 90.85H560.2249999999999V116.0ZM589.525 116.0 575.3249999999999 86.7 587.5749999999999 84.0 603.175 116.0ZM560.2249999999999 79.6H577.425Q578.425 79.6 579.675 79.5Q580.925 79.4 581.9749999999999 79.1Q584.9749999999999 78.35 586.6999999999999 76.44999999999999Q588.425 74.55 589.15 72.15Q589.875 69.75 589.875 67.44999999999999Q589.875 65.15 589.15 62.725Q588.425 60.3 586.6999999999999 58.4Q584.9749999999999 56.5 581.9749999999999 55.75Q580.925 55.449999999999996 579.675 55.375Q578.425 55.3 577.425 55.3H560.2249999999999ZM672.625 117.5Q661.8249999999999 117.5 654.125 112.775Q646.425 108.05 642.3 99.6Q638.175 91.15 638.175 80.0Q638.175 68.85 642.3 60.4Q646.425 51.95 654.125 47.225Q661.8249999999999 42.5 672.625 42.5Q683.425 42.5 691.15 47.225Q698.875 51.95 703.0 60.4Q707.125 68.85 707.125 80.0Q707.125 91.15 703.0 99.6Q698.875 108.05 691.15 112.775Q683.425 117.5 672.625 117.5ZM672.625 106.15Q679.875 106.2 684.7 102.95Q689.525 99.7 691.95 93.80000000000001Q694.375 87.9 694.375 80.0Q694.375 72.1 691.95 66.27499999999999Q689.525 60.449999999999996 684.7 57.199999999999996Q679.875 53.949999999999996 672.625 53.849999999999994Q665.375 53.8 660.575 57.05Q655.775 60.3 653.3499999999999 66.19999999999999Q650.925 72.1 650.925 80.0Q650.925 87.9 653.3249999999999 93.725Q655.7249999999999 99.55 660.55 102.8Q665.375 106.05 672.625 106.15ZM745.125 116.0V44.0H755.975L780.875 95.0L805.775 44.0H816.625V116.0H805.375V69.85L783.275 116.0H778.475L756.425 69.85V116.0Z" fill="currentColor"/></svg>
+  <div class="hero">
+    <div>
+      <p class="sub">Underwater, drone and travel videos for brands</p>
+      <p class="where"><span class="dot"></span><span>Now in <span class="fill">[Bali / Lombok / Gili's]</span>, Indonesia</span></p>
+      <div class="btns">
+        <a class="btn solid" href="#work">See my work</a>
+        <a class="btn" href="#contact">Email me</a>
+      </div>
+    </div>
+    <div>
+      <div class="vid"><span class="ph">Placeholder</span><span class="play"></span><span class="meta"><span>Best clip</span><span>0:30</span></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>About</h2>
+  <div class="stack">
+    <p>I'm Jerom. I've been diving for <span class="fill">[X years / about X dives]</span> and I'm currently travelling through Indonesia, so most of my days start on a boat.</p>
+    <p>I film what I see: the reefs, the dive shops, the places I stay and the gear I actually use. Dive centers, resorts and travel brands can use those videos in their ads, on their website or on their own socials.</p>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Work</h2>
+  <div class="work">
+    <figure><div class="vid"><span class="ph">Placeholder</span><span class="play"></span><span class="meta"><span>9:16</span><span>0:24</span></span></div><figcaption>Dive day, Gili Air<span>Dive center</span></figcaption></figure>
+    <figure><div class="vid"><span class="ph">Placeholder</span><span class="play"></span><span class="meta"><span>9:16</span><span>0:35</span></span></div><figcaption>Room tour, <span style="display:inline" class="fill">[stay]</span><span>Resort</span></figcaption></figure>
+    <figure><div class="vid"><span class="ph">Placeholder</span><span class="play"></span><span class="meta"><span>9:16</span><span>0:18</span></span></div><figcaption>Morning from above<span>Drone</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What I can film for you</h2>
+  <ul class="list">
+    <li>Short vertical videos where I show and talk about your product or place (15 to 60 seconds)</li>
+    <li>Underwater footage from the dives I'm already doing</li>
+    <li>Drone shots of your resort, boat or island</li>
+    <li>Raw clips your team can edit themselves</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <dl class="rows" style="margin:0">
+    <dt>Who I work with</dt>
+    <dd>Dive centers, resorts, liveaboards and brands that make dive or travel gear. If people use your product on the road or in the water, I'm probably a good fit.</dd>
+    <dt>Where I am</dt>
+    <dd>Right now: <span class="fill">[Bali / Lombok / Gili's]</span>. Next: <span class="fill">[next place]</span>. If your business is nearby, I'm happy to come by and film on location.</dd>
+    <dt>What I shoot with</dt>
+    <dd>DJI Action 5 Pro, DJI Osmo 360, a DJI drone, iPhone 17 Pro Max and a DJI Mic Mini. I edit everything myself.</dd>
+  </dl>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Ways to work together</h2>
+  <div class="offer">
+    <div><h3>A few videos</h3><p>3 short videos, each with a couple of different openings to test.</p></div>
+    <div><h3>A day on location</h3><p>Half a day at your place. 3 videos plus around 20 clips, with drone and/or underwater.</p></div>
+    <div><h3>Monthly</h3><p>4 to 6 new videos every month.</p></div>
+  </div>
+  <p class="note">Send me a message and I'll put together a price for what you need.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="muted">Email is the easiest way to reach me</p>
+  <p class="mail"><span class="fill" style="color:#CFCBC2;background:linear-gradient(transparent 62%,rgba(255,255,255,.12) 62%)">[your business email]</span></p>
+  <p class="muted">I usually reply within a day, depending on how far offshore I am.</p>
+  <a class="btn" href="mailto:">Email me</a>
+</div></section>
+<footer><div class="wrap">
+  <span>byjerom.com · Indonesia</span>
+  <svg viewBox="0 0 512 512" role="img" aria-label="J"><circle cx="256" cy="256" r="244" fill="none" stroke="currentColor" stroke-width="20"/><path d="M246.9375 347.875Q226.3125 347.875 212.625 337.125Q198.9375 326.375 193.4375 308.125L223.1875 301.0Q224.5625 308.625 231.1875 314.125Q237.8125 319.625 245.8125 319.625Q251.0625 319.625 256.9375 316.8125Q262.8125 314.0 265.6875 307.75Q267.4375 303.75 267.75 298.1875Q268.0625 292.625 268.0625 285.25V164.125H298.5625V285.25Q298.5625 293.625 298.5 299.9375Q298.4375 306.25 297.25 311.8125Q296.0625 317.375 292.5625 323.25Q285.1875 336.0 273.3125 341.9375Q261.4375 347.875 246.9375 347.875Z" fill="currentColor"/></svg>
+</div></footer>
+</main>
+
+</body>
+</html>
